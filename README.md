@@ -16,3 +16,15 @@ A multithreaded network port scanner built using **Python**, **Socket Programmin
 - 📊 CSV Report Export
 - 📂 Scan History
 - 🗑 Clear History Option
+
+## 🛠️ Technologies Used
+
+| Category | Technology |
+|----------|------------|
+| Programming Language | Python |
+| Web Framework | Streamlit |
+| Networking | Socket Programming |
+| Concurrency | ThreadPoolExecutor |
+| Data Processing | Pandas |
+| Data Visualization | Plotly |
+| Version Control | Git & GitHub |
