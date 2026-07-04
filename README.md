@@ -28,3 +28,29 @@ A multithreaded network port scanner built using **Python**, **Socket Programmin
 | Data Processing | Pandas |
 | Data Visualization | Plotly |
 | Version Control | Git & GitHub |
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Manthan4806/advanced-network-scanner.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd advanced-network-scanner
+```
+
+3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the application
+
+```bash
+streamlit run app.py
+```
