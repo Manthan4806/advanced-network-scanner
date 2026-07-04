@@ -54,3 +54,48 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home Page](screenshots/home.png)
+
+---
+
+### 🖥 Host Information & Summary
+
+![Host Information](screenshots/host_info.png)
+
+---
+
+### 📋 Scan Results
+
+![Scan Results](screenshots/results.png)
+
+---
+
+### 📊 Dashboard
+
+![Dashboard](screenshots/chart.png)
+
+## 📚 Skills Demonstrated
+
+- Python Programming
+- Socket Programming
+- Multithreading
+- Network Scanning
+- Service Detection
+- Banner Grabbing
+- Data Visualization
+- Streamlit Development
+- Git & GitHub
+
+## 🔮 Future Improvements
+
+- PDF Report Export
+- OS Detection
+- Vulnerability Lookup (CVE Integration)
+- Scheduled Scanning
+- Dark Mode
+- Export to JSON
