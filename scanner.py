@@ -75,7 +75,7 @@ def grab_banner(target, port):
 
             return banner[:40]
 
-    except:
+    except OSError:
         pass
 
     return "N/A"
@@ -122,7 +122,7 @@ def scan_single_port(target, port):
                 risk
             )
 
-    except:
+    except OSError:
         pass
 
     return None
