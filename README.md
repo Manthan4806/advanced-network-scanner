@@ -99,3 +99,9 @@ streamlit run app.py
 - Scheduled Scanning
 - Dark Mode
 - Export to JSON
+
+## Usage
+
+```bash
+python3 main.py
+```
